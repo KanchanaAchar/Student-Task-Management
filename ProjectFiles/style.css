@@ -1,0 +1,42 @@
+body {
+    font-family: Arial;
+    background: #eaf2ff;
+    padding: 30px;
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+h1 {
+    color: #2457a6;
+    text-align: center;
+}
+
+input {
+    padding: 12px;
+    width: 65%;
+}
+
+button {
+    padding: 12px;
+    background: #2457a6;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+li {
+    margin: 12px;
+    padding: 12px;
+    background: #eaf2ff;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
